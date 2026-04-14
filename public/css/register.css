@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #e9ecef;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 700px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Back */
+.back {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.back a {
+    text-decoration: none;
+    color: #1e73ff;
+    transition: all 0.3s ease;
+}
+
+.back a:hover {
+    text-decoration: underline;
+}
+
+/* Logo */
+.logo {
+    width: 60px;
+    height: 60px;
+    background: #1e73ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 32px;
+}
+
+.logo svg {
+    transform: scale(1.3);  
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    margin: 10px 0 5px;
+    font-weight: 600;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6c757d;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Form */
+.form-group {
+    flex: 1;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Input with icon */
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+/* Icons */
+.icon {
+    color: #6c757d;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #1e73ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #0a5cd9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 115, 255, 0.3);
+}
+
+.bottom-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.bottom-text a {
+    color: #1e73ff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.bottom-text a:hover {
+    text-decoration: underline;
+}
+
+.row:has(.form-group:only-child) {
+    justify-content: left;
+}
+
+.row:has(.form-group:only-child) .form-group {
+    max-width: 50%;
+}
